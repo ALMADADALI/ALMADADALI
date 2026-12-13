@@ -1,0 +1,66 @@
+{
+ "updated": "2026-12-13",
+ "followers": 2100,
+ "repos": 15,
+ "stars": 235,
+ "joined": null,
+ "contributions": null,
+ "days": [],
+ "languages": [],
+ "pinned": [
+  {
+   "name": "RoadMap",
+   "description": "Collection of cybersecurity roadmaps, from beginner to advanced.",
+   "stars": 83,
+   "forks": 8,
+   "language": "",
+   "color": "#8b949e"
+  },
+  {
+   "name": "BOOKS",
+   "description": "Collection of cybersecurity and hacking books.",
+   "stars": 45,
+   "forks": 11,
+   "language": "",
+   "color": "#8b949e"
+  },
+  {
+   "name": "Tools",
+   "description": "Continuously updated tools and scripts for bug bounty and pentesting.",
+   "stars": 43,
+   "forks": 7,
+   "language": "Nix",
+   "color": "#7e7eff"
+  },
+  {
+   "name": "Walkthrough-and-Writeup",
+   "description": "CTF walkthroughs and write-ups for learning.",
+   "stars": 23,
+   "forks": 5,
+   "language": "",
+   "color": "#8b949e"
+  },
+  {
+   "name": "Study-material",
+   "description": "Study resources, PoCs and security checklists.",
+   "stars": 22,
+   "forks": 7,
+   "language": "",
+   "color": "#8b949e"
+  },
+  {
+   "name": "ZeroTrace",
+   "description": "Offline password obfuscation tool with a neon UI.",
+   "stars": 19,
+   "forks": 4,
+   "language": "HTML",
+   "color": "#e34c26"
+  }
+ ],
+ "social": {
+  "youtube": 350000,
+  "youtube_manual": true,
+  "instagram": null,
+  "discord": null
+ }
+}
