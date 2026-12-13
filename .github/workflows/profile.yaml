@@ -24,7 +24,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
-          DISCORD_INVITE: ${{ secrets.DISCORD_INVITE }}
+          DISCORD_INVITE: https://discord.com/invite/xxa9H7nVrv
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/panels.py .
