@@ -71,4 +71,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=ALMADADALI&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views">
 
+<br>
+
+<sub>Maintained by <a href="https://github.com/GENESIS-PROKEY"><b>GENESIS-PROKEY</b></a> (Pritam Banik)</sub>
+
 </div>
