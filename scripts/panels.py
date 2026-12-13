@@ -36,6 +36,8 @@ CONFIG = {
         ("COMMUNITY", "green", ["SOC, bug bounty & OSINT courses", "Lab walkthroughs (CMS 2.0)", "CTFs & live sessions", "Open-source security tools"]),
     ],
     "learners": "500K+",            # not on any API: edit by hand
+    # Shown with a "+" until that platform's live number arrives (then the live number wins).
+    "manual_counts": {"instagram": 111000},
     "youtube_handle": "@CyberMindSpace",
     "discord_invite": "",           # permanent invite code, e.g. "abcXYZ" from discord.gg/abcXYZ (or secret DISCORD_INVITE)
     "arsenal": [
@@ -138,6 +140,8 @@ def fetch_social(old):
             st = r["items"][0]["statistics"]
             if not st.get("hiddenSubscriberCount"):
                 soc["youtube"] = int(st["subscriberCount"])
+                soc.pop("youtube_manual", None)  # live number now, so no "+"
+                print("YouTube:", soc["youtube"])
         except Exception as e:
             print("YouTube failed:", e)
     invite = os.environ.get("DISCORD_INVITE") or CONFIG["discord_invite"]
@@ -146,6 +150,7 @@ def fetch_social(old):
             code = invite.rstrip("/").split("/")[-1]
             r = get_json(f"https://discord.com/api/v10/invites/{code}?with_counts=true")
             soc["discord"] = int(r["approximate_member_count"])
+            print("Discord:", soc["discord"])
         except Exception as e:
             print("Discord failed:", e)
     tok = os.environ.get("IG_TOKEN")
@@ -155,6 +160,8 @@ def fetch_social(old):
             url = (f"https://graph.facebook.com/v21.0/{uid}?fields=followers_count&access_token={tok}" if uid
                    else f"https://graph.instagram.com/v21.0/me?fields=followers_count&access_token={tok}")
             soc["instagram"] = int(get_json(url)["followers_count"])
+            soc.pop("instagram_manual", None)
+            print("Instagram:", soc["instagram"])
         except Exception as e:  # never print the URL: it holds the token
             print("Instagram failed:", type(e).__name__)
     return soc
@@ -162,13 +169,16 @@ def fetch_social(old):
 
 def social_display(d):
     soc = d.get("social") or {}
-    out = {k: (compact(soc.get(k)) if soc.get(k) is not None else "—") for k in ("youtube", "instagram", "discord")}
-    if soc.get("youtube") is not None and soc.get("youtube_manual"):
-        out["youtube"] += "+"
+    vals, out = {}, {}
+    for k in ("youtube", "instagram", "discord"):
+        v, manual = soc.get(k), bool(soc.get(f"{k}_manual"))
+        if v is None and k in CONFIG["manual_counts"]:
+            v, manual = CONFIG["manual_counts"][k], True
+        vals[k] = v
+        out[k] = "—" if v is None else compact(v) + ("+" if manual else "")
     out["github"] = compact(d.get("followers"))
     out["learners"] = CONFIG["learners"]
-    parts = [soc.get("youtube"), soc.get("instagram"), soc.get("discord"), d.get("followers")]
-    known = [x for x in parts if x]
+    known = [x for x in (vals["youtube"], vals["instagram"], vals["discord"], d.get("followers")) if x]
     out["reach"] = (compact(sum(known)) + "+") if known else "—"
     return out
 
@@ -568,12 +578,6 @@ def main():
         except Exception as e:  # keep the last good snapshot rather than publishing an empty panel
             print("GitHub API failed, using snapshot:", e)
     soc = fetch_social(old_social)
-    if any(soc.get(k) != old_social.get(k) for k in ("youtube", "instagram", "discord")):
-        for k in ("youtube", "instagram", "discord"):
-            if soc.get(k) != old_social.get(k):
-                soc.pop(f"{k}_manual", None)
-        if soc.get("youtube") != old_social.get("youtube"):
-            soc.pop("youtube_manual", None)
     data["social"] = soc
     with open(snap, "w", encoding="utf-8") as fh:
         json.dump(data, fh, indent=1)
