@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/profile.yml"]
+    paths: ["scripts/**", ".github/workflows/profile.yml", "dark.svg", "light.svg", "README.md"]
 
 permissions:
   contents: write
