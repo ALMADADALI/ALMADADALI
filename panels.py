@@ -36,6 +36,8 @@ CONFIG = {
         ("COMMUNITY", "green", ["SOC, bug bounty & OSINT courses", "Lab walkthroughs (CMS 2.0)", "CTFs & live sessions", "Open-source security tools"]),
     ],
     "learners": "500K+",            # not on any API: edit by hand
+    # Shown with a "+" until that platform's live number arrives (then the live number wins).
+    "manual_counts": {"instagram": 111000},
     "youtube_handle": "@CyberMindSpace",
     "discord_invite": "",           # permanent invite code, e.g. "abcXYZ" from discord.gg/abcXYZ (or secret DISCORD_INVITE)
     "arsenal": [
@@ -158,6 +160,7 @@ def fetch_social(old):
             url = (f"https://graph.facebook.com/v21.0/{uid}?fields=followers_count&access_token={tok}" if uid
                    else f"https://graph.instagram.com/v21.0/me?fields=followers_count&access_token={tok}")
             soc["instagram"] = int(get_json(url)["followers_count"])
+            soc.pop("instagram_manual", None)
             print("Instagram:", soc["instagram"])
         except Exception as e:  # never print the URL: it holds the token
             print("Instagram failed:", type(e).__name__)
@@ -166,13 +169,16 @@ def fetch_social(old):
 
 def social_display(d):
     soc = d.get("social") or {}
-    out = {k: (compact(soc.get(k)) if soc.get(k) is not None else "—") for k in ("youtube", "instagram", "discord")}
-    if soc.get("youtube") is not None and soc.get("youtube_manual"):
-        out["youtube"] += "+"
+    vals, out = {}, {}
+    for k in ("youtube", "instagram", "discord"):
+        v, manual = soc.get(k), bool(soc.get(f"{k}_manual"))
+        if v is None and k in CONFIG["manual_counts"]:
+            v, manual = CONFIG["manual_counts"][k], True
+        vals[k] = v
+        out[k] = "—" if v is None else compact(v) + ("+" if manual else "")
     out["github"] = compact(d.get("followers"))
     out["learners"] = CONFIG["learners"]
-    parts = [soc.get("youtube"), soc.get("instagram"), soc.get("discord"), d.get("followers")]
-    known = [x for x in parts if x]
+    known = [x for x in (vals["youtube"], vals["instagram"], vals["discord"], d.get("followers")) if x]
     out["reach"] = (compact(sum(known)) + "+") if known else "—"
     return out
 
