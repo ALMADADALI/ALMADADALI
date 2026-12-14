@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13",
- "followers": 2131,
+ "updated": "2026-12-14",
+ "followers": 2134,
  "repos": 15,
- "stars": 379,
+ "stars": 380,
  "joined": 2024,
- "contributions": 179,
+ "contributions": 193,
  "days": [
   [
    "2025-12-14",
@@ -1465,6 +1465,10 @@
   [
    "2026-12-13",
    0
+  ],
+  [
+   "2026-12-14",
+   14
   ]
  ],
  "languages": [
@@ -1527,7 +1531,7 @@
   {
    "name": "Study-material",
    "description": "This repository contains structured study resources, including Proof of Concepts (PoCs) and security checklists, created for learning, practice, and revision.",
-   "stars": 22,
+   "stars": 23,
    "forks": 7,
    "language": "",
    "color": "#8b949e"
@@ -1552,6 +1556,6 @@
  "social": {
   "youtube": 367000,
   "instagram": null,
-  "discord": 1040
+  "discord": 1048
  }
 }
