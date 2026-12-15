@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14",
- "followers": 2134,
+ "updated": "2026-12-15",
+ "followers": 2137,
  "repos": 15,
- "stars": 380,
+ "stars": 381,
  "joined": 2024,
- "contributions": 193,
+ "contributions": 198,
  "days": [
   [
    "2025-12-14",
@@ -1468,38 +1468,42 @@
   ],
   [
    "2026-12-14",
-   14
+   19
+  ],
+  [
+   "2026-12-15",
+   0
   ]
  ],
  "languages": [
   [
    "TypeScript",
-   0.5069,
+   0.4154,
    "#3178c6"
   ],
   [
+   "HTML",
+   0.2621,
+   "#e34c26"
+  ],
+  [
    "Python",
-   0.2157,
+   0.1779,
    "#3572A5"
   ],
   [
    "JavaScript",
-   0.1546,
+   0.1267,
    "#f1e05a"
   ],
   [
-   "HTML",
-   0.101,
-   "#e34c26"
-  ],
-  [
    "CSS",
-   0.0151,
+   0.0124,
    "#663399"
   ],
   [
    "Shell",
-   0.0023,
+   0.0019,
    "#89e051"
   ]
  ],
@@ -1509,8 +1513,8 @@
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
    "stars": 84,
    "forks": 8,
-   "language": "",
-   "color": "#8b949e"
+   "language": "HTML",
+   "color": "#e34c26"
   },
   {
    "name": "BOOKS",
@@ -1523,7 +1527,7 @@
   {
    "name": "Tools",
    "description": "\ud83d\udee0\ufe0f This repository is continuously updated with new tools, scripts, and resources to support bug bounty hunters, penetration testers, researchers, and learners in their journey.",
-   "stars": 45,
+   "stars": 46,
    "forks": 7,
    "language": "Nix",
    "color": "#7e7eff"
@@ -1556,6 +1560,6 @@
  "social": {
   "youtube": 367000,
   "instagram": null,
-  "discord": 1048
+  "discord": 1053
  }
 }
