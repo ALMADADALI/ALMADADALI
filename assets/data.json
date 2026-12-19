@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-19",
- "followers": 2151,
+ "followers": 2152,
  "repos": 15,
  "stars": 383,
  "joined": 2024,
@@ -1494,22 +1494,22 @@
  "languages": [
   [
    "TypeScript",
-   0.415,
+   0.4147,
    "#3178c6"
   ],
   [
    "HTML",
-   0.2618,
+   0.2616,
    "#e34c26"
   ],
   [
    "Python",
-   0.1787,
+   0.1789,
    "#3572A5"
   ],
   [
    "JavaScript",
-   0.1266,
+   0.1265,
    "#f1e05a"
   ],
   [
@@ -1576,6 +1576,6 @@
  "social": {
   "youtube": 368000,
   "instagram": null,
-  "discord": 1069
+  "discord": 1068
  }
 }
