@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23",
- "followers": 2161,
+ "updated": "2026-12-24",
+ "followers": 2169,
  "repos": 15,
- "stars": 383,
+ "stars": 384,
  "joined": 2024,
  "contributions": 200,
  "days": [
@@ -1477,6 +1477,10 @@
   [
    "2026-12-23",
    0
+  ],
+  [
+   "2026-12-24",
+   0
   ]
  ],
  "languages": [
@@ -1531,7 +1535,7 @@
   {
    "name": "Tools",
    "description": "\ud83d\udee0\ufe0f This repository is continuously updated with new tools, scripts, and resources to support bug bounty hunters, penetration testers, researchers, and learners in their journey.",
-   "stars": 46,
+   "stars": 47,
    "forks": 6,
    "language": "Nix",
    "color": "#7e7eff"
@@ -1564,6 +1568,6 @@
  "social": {
   "youtube": 369000,
   "instagram": null,
-  "discord": 1077
+  "discord": 1095
  }
 }
