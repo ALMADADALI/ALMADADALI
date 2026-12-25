@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "followers": 2188,
+ "followers": 2192,
  "repos": 15,
  "stars": 384,
  "joined": 2024,
@@ -1532,7 +1532,7 @@
    "name": "BOOKS",
    "description": "\ud83d\udcda A collection of cybersecurity and hacking books for learners, buggers, and techies.",
    "stars": 48,
-   "forks": 11,
+   "forks": 12,
    "language": "",
    "color": "#8b949e"
   },
@@ -1572,6 +1572,6 @@
  "social": {
   "youtube": 370000,
   "instagram": null,
-  "discord": 1122
+  "discord": 1125
  }
 }
