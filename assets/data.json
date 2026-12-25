@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-25",
- "followers": 2192,
+ "followers": 2196,
  "repos": 15,
- "stars": 384,
+ "stars": 388,
  "joined": 2024,
  "contributions": 200,
  "days": [
@@ -1523,7 +1523,7 @@
   {
    "name": "RoadMap",
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
-   "stars": 84,
+   "stars": 85,
    "forks": 9,
    "language": "HTML",
    "color": "#e34c26"
@@ -1531,7 +1531,7 @@
   {
    "name": "BOOKS",
    "description": "\ud83d\udcda A collection of cybersecurity and hacking books for learners, buggers, and techies.",
-   "stars": 48,
+   "stars": 49,
    "forks": 12,
    "language": "",
    "color": "#8b949e"
@@ -1570,8 +1570,8 @@
   }
  ],
  "social": {
-  "youtube": 370000,
+  "youtube": 371000,
   "instagram": null,
-  "discord": 1125
+  "discord": 1135
  }
 }
