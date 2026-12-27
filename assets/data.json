@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-27",
- "followers": 2222,
+ "followers": 2276,
  "repos": 16,
- "stars": 392,
+ "stars": 420,
  "joined": 2024,
  "contributions": 202,
  "days": [
@@ -1503,7 +1503,7 @@
   {
    "name": "RoadMap",
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
-   "stars": 88,
+   "stars": 91,
    "forks": 9,
    "language": "HTML",
    "color": "#e34c26"
@@ -1511,7 +1511,7 @@
   {
    "name": "BOOKS",
    "description": "\ud83d\udcda A collection of cybersecurity and hacking books for learners, buggers, and techies.",
-   "stars": 49,
+   "stars": 52,
    "forks": 12,
    "language": "",
    "color": "#8b949e"
@@ -1519,7 +1519,7 @@
   {
    "name": "Tools",
    "description": "\ud83d\udee0\ufe0f This repository is continuously updated with new tools, scripts, and resources to support bug bounty hunters, penetration testers, researchers, and learners in their journey.",
-   "stars": 47,
+   "stars": 49,
    "forks": 6,
    "language": "Nix",
    "color": "#7e7eff"
@@ -1527,7 +1527,7 @@
   {
    "name": "Study-material",
    "description": "This repository contains structured study resources, including Proof of Concepts (PoCs) and security checklists, created for learning, practice, and revision.",
-   "stars": 23,
+   "stars": 24,
    "forks": 7,
    "language": "",
    "color": "#8b949e"
@@ -1535,7 +1535,7 @@
   {
    "name": "Walkthrough-and-Writeup",
    "description": "Welcome to my Capture The Flag (CTF) Walkthroughs & Writeups Repository. This repository contains educational, step-by-step solutions for various CTF platforms, created strictly for learning and skill development in cybersecurity.",
-   "stars": 24,
+   "stars": 25,
    "forks": 5,
    "language": "",
    "color": "#8b949e"
@@ -1543,15 +1543,15 @@
   {
    "name": "ZeroTrace",
    "description": "ZeroTrace is a lightweight, offline-first, privacy-respecting password obfuscation tool with a neon/glass UI and Matrix rain aesthetic. It generates a deterministic obfuscated string from your input, so you only need to remember the original phrase.  Note: This is deterministic obfuscation, not cryptographic encryption.",
-   "stars": 21,
+   "stars": 22,
    "forks": 4,
    "language": "HTML",
    "color": "#e34c26"
   }
  ],
  "social": {
-  "youtube": 371000,
+  "youtube": 372000,
   "instagram": null,
-  "discord": 1152
+  "discord": 1171
  }
 }
