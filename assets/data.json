@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-27",
- "followers": 2203,
- "repos": 15,
- "stars": 388,
+ "followers": 2222,
+ "repos": 16,
+ "stars": 392,
  "joined": 2024,
- "contributions": 200,
+ "contributions": 202,
  "days": [
   [
    "2025-12-28",
@@ -1464,38 +1464,38 @@
   ],
   [
    "2026-12-27",
-   0
+   2
   ]
  ],
  "languages": [
   [
-   "TypeScript",
-   0.4147,
-   "#3178c6"
-  ],
-  [
    "HTML",
-   0.2616,
+   0.5663,
    "#e34c26"
   ],
   [
+   "TypeScript",
+   0.2436,
+   "#3178c6"
+  ],
+  [
    "Python",
-   0.1789,
+   0.1051,
    "#3572A5"
   ],
   [
    "JavaScript",
-   0.1265,
+   0.0743,
    "#f1e05a"
   ],
   [
    "CSS",
-   0.0124,
+   0.0073,
    "#663399"
   ],
   [
    "Shell",
-   0.0019,
+   0.0011,
    "#89e051"
   ]
  ],
@@ -1503,7 +1503,7 @@
   {
    "name": "RoadMap",
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
-   "stars": 85,
+   "stars": 88,
    "forks": 9,
    "language": "HTML",
    "color": "#e34c26"
@@ -1552,6 +1552,6 @@
  "social": {
   "youtube": 371000,
   "instagram": null,
-  "discord": 1149
+  "discord": 1152
  }
 }
