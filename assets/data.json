@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-28",
- "followers": 2291,
+ "followers": 2339,
  "repos": 16,
- "stars": 423,
+ "stars": 441,
  "joined": 2024,
  "contributions": 202,
  "days": [
@@ -1474,32 +1474,32 @@
  "languages": [
   [
    "HTML",
-   0.5663,
+   0.6122,
    "#e34c26"
   ],
   [
    "TypeScript",
-   0.2436,
+   0.2123,
    "#3178c6"
   ],
   [
    "Python",
-   0.1051,
+   0.0916,
    "#3572A5"
   ],
   [
    "JavaScript",
-   0.0743,
+   0.0703,
    "#f1e05a"
   ],
   [
    "CSS",
-   0.0073,
+   0.0105,
    "#663399"
   ],
   [
    "Shell",
-   0.0011,
+   0.001,
    "#89e051"
   ]
  ],
@@ -1507,15 +1507,15 @@
   {
    "name": "RoadMap",
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
-   "stars": 91,
-   "forks": 9,
+   "stars": 96,
+   "forks": 10,
    "language": "HTML",
    "color": "#e34c26"
   },
   {
    "name": "BOOKS",
    "description": "\ud83d\udcda A collection of cybersecurity and hacking books for learners, buggers, and techies.",
-   "stars": 52,
+   "stars": 53,
    "forks": 12,
    "language": "",
    "color": "#8b949e"
@@ -1523,7 +1523,7 @@
   {
    "name": "Tools",
    "description": "\ud83d\udee0\ufe0f This repository is continuously updated with new tools, scripts, and resources to support bug bounty hunters, penetration testers, researchers, and learners in their journey.",
-   "stars": 49,
+   "stars": 50,
    "forks": 6,
    "language": "Nix",
    "color": "#7e7eff"
@@ -1531,7 +1531,7 @@
   {
    "name": "Study-material",
    "description": "This repository contains structured study resources, including Proof of Concepts (PoCs) and security checklists, created for learning, practice, and revision.",
-   "stars": 24,
+   "stars": 25,
    "forks": 7,
    "language": "",
    "color": "#8b949e"
@@ -1556,6 +1556,6 @@
  "social": {
   "youtube": 372000,
   "instagram": null,
-  "discord": 1173
+  "discord": 1177
  }
 }
