@@ -1,8 +1,8 @@
 {
  "updated": "2027-01-02",
- "followers": 2438,
+ "followers": 2450,
  "repos": 16,
- "stars": 467,
+ "stars": 475,
  "joined": 2024,
  "contributions": 203,
  "days": [
@@ -1527,7 +1527,7 @@
   {
    "name": "RoadMap",
    "description": "Collection of cybersecurity and ethical hacking roadmaps from beginner to advanced, curated by CYBER MIND SPACE.",
-   "stars": 102,
+   "stars": 105,
    "forks": 10,
    "language": "HTML",
    "color": "#e34c26"
@@ -1574,8 +1574,8 @@
   }
  ],
  "social": {
-  "youtube": 374000,
+  "youtube": 375000,
   "instagram": null,
-  "discord": 1193
+  "discord": 1197
  }
 }
